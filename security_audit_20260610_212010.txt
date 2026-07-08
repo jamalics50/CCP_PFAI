@@ -1,0 +1,251 @@
+==========================================================================================
+                  CYBER THREAT SIEM – COMPREHENSIVE SECURITY AUDIT REPORT                 
+==========================================================================================
+  Generated At : 2026-06-10 21:20:10 UTC
+  Report ID    : AUDIT-20260610212010
+  System State : ACTIVE
+
+------------------------------------------------------------------------------------------
+  [1] INGESTION STATISTICS
+------------------------------------------------------------------------------------------
+  Total Attempted  : 66
+  Accepted         : 66
+  Rejected (Dup)   : 0
+  Rejected (Bad)   : 0
+
+------------------------------------------------------------------------------------------
+  [2] EVENT TYPE FREQUENCY
+------------------------------------------------------------------------------------------
+  TRAFFIC_ANOMALY        28  ████████████
+  LOGIN_FAIL             22  ██████████
+  LOGIN_SUCCESS          11  █████
+  MALWARE_SPOTTED         5  ██
+
+------------------------------------------------------------------------------------------
+  [3] RISK TIER DISTRIBUTION
+------------------------------------------------------------------------------------------
+  LOW    (0.0 – 3.9) :   21
+  MEDIUM (4.0 – 6.9) :   16
+  HIGH   (7.0 – 10.0):   29
+  Average Risk Score : 5.546
+
+------------------------------------------------------------------------------------------
+  [4] TOP 10 SOURCE IPs
+------------------------------------------------------------------------------------------
+   1. 10.0.1.20           Events: 9
+   2. 10.0.1.5            Events: 7
+   3. 172.16.0.3          Events: 6
+   4. 203.0.113.7         Events: 6
+   5. 203.0.113.19        Events: 6
+   6. 10.0.1.8            Events: 5
+   7. 198.51.100.4        Events: 5
+   8. 203.0.113.77        Events: 5
+   9. 172.16.0.7          Events: 3
+  10. 192.168.10.9        Events: 3
+
+------------------------------------------------------------------------------------------
+  [5] TOP 10 ACTIVE USERS
+------------------------------------------------------------------------------------------
+   1. admin               Events: 24
+   2. carol               Events: 8
+   3. bob                 Events: 7
+   4. frank               Events: 5
+   5. dave                Events: 4
+   6. svc_db              Events: 4
+   7. alice               Events: 3
+   8. grace               Events: 3
+   9. eve                 Events: 3
+  10. hans                Events: 2
+
+------------------------------------------------------------------------------------------
+  [6] ALL ACTIVE ALERTS  [16 total]
+------------------------------------------------------------------------------------------
+  ALT-0016  [CRITICAL]  Malware Outbreak Spike
+       Global malware event count reached 5 (threshold=3). A coordinated malware outbreak may be underway.
+       IP: N/A  User: N/A  Evidence: 5  At: 21:17:57
+
+  ALT-0015  [CRITICAL]  Data Exfiltration
+       Oversized traffic anomaly from 203.0.113.77 (user=admin, size=720.5KB, threshold=500KB). Possible data exfiltration in progress.
+       IP: 203.0.113.77  User: admin  Evidence: 1  At: 21:17:57
+
+  ALT-0014  [CRITICAL]  Data Exfiltration
+       Oversized traffic anomaly from 192.168.200.1 (user=admin, size=878.2KB, threshold=500KB). Possible data exfiltration in progress.
+       IP: 192.168.200.1  User: admin  Evidence: 1  At: 21:17:57
+
+  ALT-0013  [CRITICAL]  Data Exfiltration
+       Oversized traffic anomaly from 203.0.113.77 (user=admin, size=570.1KB, threshold=500KB). Possible data exfiltration in progress.
+       IP: 203.0.113.77  User: admin  Evidence: 1  At: 21:17:57
+
+  ALT-0012  [CRITICAL]  Data Exfiltration
+       Oversized traffic anomaly from 192.168.200.1 (user=admin, size=1208.8KB, threshold=500KB). Possible data exfiltration in progress.
+       IP: 192.168.200.1  User: admin  Evidence: 1  At: 21:17:57
+
+  ALT-0011  [CRITICAL]  Data Exfiltration
+       Oversized traffic anomaly from 203.0.113.77 (user=admin, size=643.0KB, threshold=500KB). Possible data exfiltration in progress.
+       IP: 203.0.113.77  User: admin  Evidence: 1  At: 21:17:57
+
+  ALT-0010  [CRITICAL]  Data Exfiltration
+       Oversized traffic anomaly from 203.0.113.77 (user=admin, size=821.7KB, threshold=500KB). Possible data exfiltration in progress.
+       IP: 203.0.113.77  User: admin  Evidence: 1  At: 21:17:57
+
+  ALT-0009  [CRITICAL]  Malware Detected
+       Malicious payload signature detected from 10.0.1.8 (user=carol, size=106.3KB, risk=8.7). Immediate containment advised.
+       IP: 10.0.1.8  User: carol  Evidence: 1  At: 21:17:57
+
+  ALT-0008  [CRITICAL]  Malware Detected
+       Malicious payload signature detected from 10.0.1.5 (user=bob, size=66.8KB, risk=9.8). Immediate containment advised.
+       IP: 10.0.1.5  User: bob  Evidence: 1  At: 21:17:57
+
+  ALT-0007  [CRITICAL]  Malware Detected
+       Malicious payload signature detected from 203.0.113.99 (user=bob, size=57.7KB, risk=9.2). Immediate containment advised.
+       IP: 203.0.113.99  User: bob  Evidence: 1  At: 21:17:57
+
+  ALT-0004  [CRITICAL]  Brute Force – User
+       User 'admin' has 16 LOGIN_FAIL events (threshold=5). Account may be under targeted brute-force attack.
+       IP: N/A  User: admin  Evidence: 16  At: 21:17:57
+
+  ALT-0006  [HIGH    ]  Malware Detected
+       Malicious payload signature detected from 198.18.0.87 (user=eve, size=41.4KB, risk=7.8). Immediate containment advised.
+       IP: 198.18.0.87  User: eve  Evidence: 1  At: 21:17:57
+
+  ALT-0005  [HIGH    ]  Malware Detected
+       Malicious payload signature detected from 198.18.0.55 (user=frank, size=35.5KB, risk=8.1). Immediate containment advised.
+       IP: 198.18.0.55  User: frank  Evidence: 1  At: 21:17:57
+
+  ALT-0003  [HIGH    ]  Brute Force – IP
+       Source IP 198.51.100.4 generated 5 consecutive LOGIN_FAIL events (threshold=5). Possible automated credential stuffing or dictionary attack.
+       IP: 198.51.100.4  User: N/A  Evidence: 5  At: 21:17:57
+
+  ALT-0002  [HIGH    ]  Brute Force – IP
+       Source IP 203.0.113.19 generated 6 consecutive LOGIN_FAIL events (threshold=5). Possible automated credential stuffing or dictionary attack.
+       IP: 203.0.113.19  User: N/A  Evidence: 6  At: 21:17:57
+
+  ALT-0001  [HIGH    ]  Brute Force – IP
+       Source IP 203.0.113.7 generated 5 consecutive LOGIN_FAIL events (threshold=5). Possible automated credential stuffing or dictionary attack.
+       IP: 203.0.113.7  User: N/A  Evidence: 5  At: 21:17:57
+
+------------------------------------------------------------------------------------------
+  [7] PREDICTIVE THREAT FORECAST
+------------------------------------------------------------------------------------------
+  Windows Analysed  : 41
+  Predicted Threats : 0.00
+  Growth Rate       : -40.00%
+  Security Posture  : *** STABLE ***
+  Reasoning         : Predicted 0.0 high-risk events with a -40.0% trend – environment appears stable.
+
+  Historical Window Counts:
+  W01 |                                          | 0
+  W02 |                                          | 0
+  W03 |                                          | 0
+  W04 |                                          | 0
+  W05 |                                          | 0
+  W06 |                                          | 0
+  W07 |                                          | 0
+  W08 |                                          | 0
+  W09 |                                          | 0
+  W10 |                                          | 0
+  W11 |                                          | 0
+  W12 | ██████████                               | 5
+  W13 | ████████████                             | 6
+  W14 | ██████████                               | 5
+  W15 |                                          | 0
+  W16 |                                          | 0
+  W17 |                                          | 0
+  W18 |                                          | 0
+  W19 |                                          | 0
+  W20 | ██                                       | 1
+  W21 | ██                                       | 1
+  W22 | ████                                     | 2
+  W23 | ██                                       | 1
+  W24 | ██                                       | 1
+  W25 |                                          | 0
+  W26 |                                          | 0
+  W27 |                                          | 0
+  W28 |                                          | 0
+  W29 | ██                                       | 1
+  W30 | ██                                       | 1
+  W31 | ██                                       | 1
+  W32 | ██                                       | 1
+  W33 | ██                                       | 1
+  W34 | ██                                       | 1
+  W35 | ██                                       | 1
+  W36 |                                          | 0
+  W37 |                                          | 0
+  W38 |                                          | 0
+  W39 |                                          | 0
+  W40 |                                          | 0
+  W41 |                                          | 0
+
+------------------------------------------------------------------------------------------
+  [8] COMPLETE LOG LISTING  [66 entries]
+------------------------------------------------------------------------------------------
+  [2026-06-10 15:21:36] 10.0.1.8        | TRAFFIC_ANOMALY    | user=grace        | port=   80 | size=   43.81KB | risk=5.0
+  [2026-06-10 15:24:55] 10.0.1.5        | TRAFFIC_ANOMALY    | user=bob          | port= 5432 | size=  160.14KB | risk=4.2
+  [2026-06-10 15:25:33] 172.16.0.3      | LOGIN_FAIL         | user=eve          | port= 5432 | size=   42.60KB | risk=3.5
+  [2026-06-10 15:29:05] 10.0.1.20       | LOGIN_FAIL         | user=bob          | port=   25 | size=   70.92KB | risk=3.4
+  [2026-06-10 15:30:46] 192.168.10.5    | TRAFFIC_ANOMALY    | user=frank        | port=   25 | size=   31.72KB | risk=4.0
+  [2026-06-10 15:34:04] 10.0.1.20       | LOGIN_SUCCESS      | user=hans         | port=  443 | size=   55.78KB | risk=0.9
+  [2026-06-10 15:43:18] 10.0.1.20       | LOGIN_SUCCESS      | user=grace        | port= 3306 | size=  161.91KB | risk=0.5
+  [2026-06-10 15:45:39] 10.0.1.20       | LOGIN_FAIL         | user=alice        | port=   80 | size=   17.22KB | risk=3.5
+  [2026-06-10 15:48:24] 172.16.0.7      | TRAFFIC_ANOMALY    | user=carol        | port= 8080 | size=  149.02KB | risk=5.1
+  [2026-06-10 15:49:54] 172.16.0.3      | LOGIN_SUCCESS      | user=frank        | port= 8080 | size=  191.45KB | risk=1.0
+  [2026-06-10 15:59:14] 172.16.0.3      | LOGIN_SUCCESS      | user=bob          | port= 5432 | size=  120.78KB | risk=1.7
+  [2026-06-10 15:59:34] 172.16.0.3      | TRAFFIC_ANOMALY    | user=grace        | port=  443 | size=  101.95KB | risk=4.2
+  [2026-06-10 16:00:57] 10.0.1.20       | TRAFFIC_ANOMALY    | user=carol        | port=  443 | size=  107.92KB | risk=5.6
+  [2026-06-10 16:01:39] 10.0.1.20       | LOGIN_SUCCESS      | user=bob          | port=   53 | size=  127.17KB | risk=1.1
+  [2026-06-10 16:11:06] 10.0.1.20       | TRAFFIC_ANOMALY    | user=carol        | port= 3306 | size=  197.91KB | risk=5.3
+  [2026-06-10 16:14:08] 10.0.1.5        | TRAFFIC_ANOMALY    | user=frank        | port=   80 | size=  185.83KB | risk=5.8
+  [2026-06-10 16:16:20] 192.168.10.5    | TRAFFIC_ANOMALY    | user=carol        | port=   80 | size=  174.12KB | risk=4.6
+  [2026-06-10 16:25:37] 10.0.1.5        | LOGIN_FAIL         | user=dave         | port=   22 | size=   14.29KB | risk=3.6
+  [2026-06-10 16:30:06] 10.0.1.8        | LOGIN_SUCCESS      | user=carol        | port=   25 | size=  119.32KB | risk=1.1
+  [2026-06-10 16:33:49] 10.0.1.12       | LOGIN_SUCCESS      | user=carol        | port= 3389 | size=   33.11KB | risk=1.3
+  [2026-06-10 16:35:01] 192.168.10.9    | LOGIN_FAIL         | user=dave         | port=   80 | size=  121.87KB | risk=3.2
+  [2026-06-10 16:38:58] 192.168.10.9    | TRAFFIC_ANOMALY    | user=dave         | port=   22 | size=  132.29KB | risk=5.5
+  [2026-06-10 16:41:08] 10.0.1.20       | LOGIN_FAIL         | user=carol        | port=   53 | size=   48.68KB | risk=3.5
+  [2026-06-10 16:43:13] 10.0.1.8        | TRAFFIC_ANOMALY    | user=alice        | port= 8080 | size=   44.72KB | risk=5.5
+  [2026-06-10 16:54:52] 10.0.1.20       | TRAFFIC_ANOMALY    | user=frank        | port=   22 | size=   45.89KB | risk=4.1
+  [2026-06-10 16:56:48] 10.0.1.8        | LOGIN_SUCCESS      | user=alice        | port=   80 | size=  102.88KB | risk=0.9
+  [2026-06-10 17:01:24] 192.168.10.9    | TRAFFIC_ANOMALY    | user=hans         | port=   53 | size=   24.29KB | risk=4.5
+  [2026-06-10 17:04:46] 172.16.0.3      | TRAFFIC_ANOMALY    | user=dave         | port= 8080 | size=  142.62KB | risk=4.8
+  [2026-06-10 17:09:37] 172.16.0.7      | TRAFFIC_ANOMALY    | user=eve          | port=   22 | size=  136.09KB | risk=4.2
+  [2026-06-10 17:09:51] 172.16.0.7      | TRAFFIC_ANOMALY    | user=bob          | port=   25 | size=   15.85KB | risk=4.6
+  [2026-06-10 17:18:24] 198.51.100.4    | LOGIN_FAIL         | user=admin        | port=   22 | size=    0.81KB | risk=8.7
+  [2026-06-10 17:20:04] 203.0.113.19    | LOGIN_FAIL         | user=admin        | port=   22 | size=    1.20KB | risk=7.9
+  [2026-06-10 17:21:21] 203.0.113.7     | LOGIN_FAIL         | user=admin        | port=   22 | size=    1.50KB | risk=8.7
+  [2026-06-10 17:21:29] 203.0.113.7     | LOGIN_FAIL         | user=admin        | port=   22 | size=    1.31KB | risk=8.1
+  [2026-06-10 17:21:29] 198.51.100.4    | LOGIN_FAIL         | user=admin        | port=   22 | size=    0.20KB | risk=8.7
+  [2026-06-10 17:24:20] 203.0.113.19    | LOGIN_FAIL         | user=admin        | port=   22 | size=    1.44KB | risk=9.0
+  [2026-06-10 17:27:10] 198.51.100.4    | LOGIN_FAIL         | user=admin        | port=   22 | size=    1.42KB | risk=8.1
+  [2026-06-10 17:28:16] 203.0.113.7     | LOGIN_FAIL         | user=admin        | port=   22 | size=    0.78KB | risk=7.4
+  [2026-06-10 17:28:23] 203.0.113.19    | LOGIN_FAIL         | user=admin        | port=   22 | size=    1.11KB | risk=7.3
+  [2026-06-10 17:29:19] 203.0.113.19    | LOGIN_FAIL         | user=admin        | port=   22 | size=    1.46KB | risk=8.2
+  [2026-06-10 17:31:34] 198.51.100.4    | LOGIN_FAIL         | user=admin        | port=   22 | size=    0.16KB | risk=7.2
+  [2026-06-10 17:31:42] 203.0.113.7     | LOGIN_FAIL         | user=admin        | port=   22 | size=    1.40KB | risk=8.7
+  [2026-06-10 17:33:09] 203.0.113.7     | LOGIN_FAIL         | user=admin        | port=   22 | size=    0.18KB | risk=7.8
+  [2026-06-10 17:34:17] 203.0.113.19    | LOGIN_FAIL         | user=admin        | port=   22 | size=    1.15KB | risk=7.1
+  [2026-06-10 17:35:12] 198.51.100.4    | LOGIN_FAIL         | user=admin        | port=   22 | size=    0.89KB | risk=7.6
+  [2026-06-10 17:37:37] 203.0.113.19    | LOGIN_FAIL         | user=admin        | port=   22 | size=    0.80KB | risk=8.7
+  [2026-06-10 18:32:57] 203.0.113.7     | LOGIN_SUCCESS      | user=admin        | port=   22 | size=    0.20KB | risk=8.5
+  [2026-06-10 18:42:57] 198.18.0.55     | MALWARE_SPOTTED    | user=frank        | port=  443 | size=   35.55KB | risk=8.1
+  [2026-06-10 18:51:57] 198.18.0.87     | MALWARE_SPOTTED    | user=eve          | port= 8080 | size=   41.36KB | risk=7.8
+  [2026-06-10 19:00:57] 203.0.113.99    | MALWARE_SPOTTED    | user=bob          | port=  443 | size=   57.70KB | risk=9.2
+  [2026-06-10 19:09:57] 10.0.1.5        | MALWARE_SPOTTED    | user=bob          | port=  443 | size=   66.83KB | risk=9.8
+  [2026-06-10 19:18:57] 10.0.1.8        | MALWARE_SPOTTED    | user=carol        | port= 8080 | size=  106.30KB | risk=8.7
+  [2026-06-10 20:02:57] 203.0.113.77    | TRAFFIC_ANOMALY    | user=admin        | port= 4444 | size=  821.72KB | risk=9.5
+  [2026-06-10 20:12:57] 203.0.113.77    | TRAFFIC_ANOMALY    | user=admin        | port= 4444 | size=  642.97KB | risk=9.0
+  [2026-06-10 20:22:57] 192.168.200.1   | TRAFFIC_ANOMALY    | user=admin        | port= 4444 | size= 1208.76KB | risk=9.8
+  [2026-06-10 20:32:57] 203.0.113.77    | TRAFFIC_ANOMALY    | user=admin        | port= 4444 | size=  570.11KB | risk=8.7
+  [2026-06-10 20:42:57] 192.168.200.1   | TRAFFIC_ANOMALY    | user=admin        | port= 4444 | size=  878.16KB | risk=9.2
+  [2026-06-10 20:52:57] 203.0.113.77    | TRAFFIC_ANOMALY    | user=admin        | port= 4444 | size=  472.06KB | risk=7.8
+  [2026-06-10 21:02:57] 203.0.113.77    | TRAFFIC_ANOMALY    | user=admin        | port= 4444 | size=  720.50KB | risk=9.4
+  [2026-06-10 21:34:33] 10.0.1.5        | TRAFFIC_ANOMALY    | user=svc_db       | port= 3306 | size=   16.58KB | risk=1.8
+  [2026-06-10 21:51:32] 172.16.0.3      | LOGIN_SUCCESS      | user=svc_db       | port=  443 | size=   97.63KB | risk=2.9
+  [2026-06-10 21:52:54] 10.0.1.12       | TRAFFIC_ANOMALY    | user=svc_db       | port=   22 | size=   31.17KB | risk=3.2
+  [2026-06-10 21:56:00] 192.168.10.5    | TRAFFIC_ANOMALY    | user=svc_backup   | port=   22 | size=    9.68KB | risk=1.8
+  [2026-06-10 22:00:17] 10.0.1.5        | LOGIN_SUCCESS      | user=svc_web      | port=  443 | size=   54.79KB | risk=3.0
+  [2026-06-10 22:05:43] 10.0.1.5        | TRAFFIC_ANOMALY    | user=svc_db       | port= 8080 | size=   66.86KB | risk=1.6
+  [2026-06-10 22:11:20] 10.0.1.12       | TRAFFIC_ANOMALY    | user=svc_backup   | port= 8080 | size=   71.90KB | risk=1.1
+
+==========================================================================================
+                                       END OF REPORT                                      
+==========================================================================================
